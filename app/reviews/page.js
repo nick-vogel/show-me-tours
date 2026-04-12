@@ -10,6 +10,19 @@ import {addLocalBusiness, addLogo} from "../../components/Schema";
 
 export const reviews = [
   {
+    slug: `/brittany`,
+    image: {
+      src: `https://images.showmetours.biz/IMG_6691.webp`,
+      width: 640,
+      height: 360,
+      altDescription: `Southwest Christian Schools choir group posed in front of Carnegie Hall.`
+    },
+    name: `When my choir earned an invitation to perform at Carnegie Hall I knew who I needed to call to ensure a great experience.`,
+    cta: `Read more...`,
+    label: `Read more about the review from Brittany`,
+    author: [{name: `Brittany F. - K-12 Vocal Music Instructor, Southwest Christian Schools`}]
+  },
+  {
     slug: `/aultman-family`,
     image: {
       src: `https://images.showmetours.biz/the-aultman-family/aultman-0.webp`,

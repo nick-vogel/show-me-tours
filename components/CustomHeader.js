@@ -1,4 +1,5 @@
 export default function Header({children, headerLevel, className}) {
-    const CustomHeader = `${headerLevel}`
+    if (!headerLevel) return null
+    const CustomHeader = headerLevel
     return <CustomHeader className={className}>{children}</CustomHeader>
 }
