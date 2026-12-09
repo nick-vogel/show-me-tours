@@ -329,6 +329,14 @@ body {
     display: block;
 }
 
+/* A review page with no photo carousel ends on the read-more button.
+   Match the space a carousel leaves above the footer:
+   .reviews padding-bottom plus .carousel-container margin-bottom.
+   Pages that still render a carousel are unchanged, because the button is not last. */
+main.max-width > .flex:last-child {
+    margin-bottom: calc(1rem + 2rem);
+}
+
 .review-box {
     border: 1px solid var(--brandFontColorRev);
     box-shadow: 3px 3px 0 var(--brandFontColorRev);

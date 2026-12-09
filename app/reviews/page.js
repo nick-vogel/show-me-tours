@@ -10,6 +10,19 @@ import {addLocalBusiness, addLogo} from "../../components/Schema";
 
 export const reviews = [
   {
+    slug: `/katie-fletcher`,
+    image: {
+      src: `/assets/images/reviews/katie-fletcher.webp`,
+      width: 640,
+      height: 360,
+      altDescription: `Katie Fletcher with her daughter and another mom and daughter at Tiffany's Blue Box Cafe in New York City.`
+    },
+    name: `This is my 3rd trip planned by Daniel dating back to 2002! He is truly the best in the business!`,
+    cta: `Read more...`,
+    label: `Read more about the review from Katie Fletcher`,
+    author: [{name: `Katie Fletcher - Elementary Teacher, Aucilla Christian Academy`}]
+  },
+  {
     slug: `/brittany`,
     image: {
       src: `https://images.showmetours.biz/IMG_6691.webp`,
